@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nikhil Industries | Heavy Metal & Steel Manufacturing</title>
+    <meta name="description" content="Nikhil Industries - Specializing in Basic Iron and Steel Manufacturing in Talwade, Pune." />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased font-['Poppins']">
+    
+    <!-- Header -->
+    <header id="main-header" class="fixed top-0 w-full z-50 transition-all duration-300 bg-white/95 backdrop-blur-md py-4 shadow-sm border-b border-slate-100">
+      <div class="container mx-auto px-4 md:px-6 flex justify-between items-center">
+        <div class="flex items-center gap-2">
+          <!-- Industry Logo Style -->
+          <div class="w-12 h-12 bg-slate-800 rounded flex items-center justify-center text-white">
+            <i data-lucide="anvil" class="w-7 h-7"></i>
+          </div>
+          <div>
+            <h1 class="text-xl md:text-2xl font-bold text-slate-900 tracking-tighter uppercase leading-none">
+              Nikhil <span class="text-blue-700">Industries</span>
+            </h1>
+            <p class="text-[10px] text-slate-500 uppercase tracking-[0.2em] font-semibold">Iron & Steel Division</p>
+          </div>
+        </div>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center gap-10">
+          <a href="#home" class="nav-link text-xs font-bold text-slate-600 hover:text-blue-700 uppercase tracking-widest transition-colors">Home</a>
+          <a href="#about" class="nav-link text-xs font-bold text-slate-600 hover:text-blue-700 uppercase tracking-widest transition-colors">About Us</a>
+          <a href="#services" class="nav-link text-xs font-bold text-slate-600 hover:text-blue-700 uppercase tracking-widest transition-colors">Services</a>
+          <a href="#products" class="nav-link text-xs font-bold text-slate-600 hover:text-blue-700 uppercase tracking-widest transition-colors">Products</a>
+          <a href="#contact" class="px-6 py-2.5 bg-slate-900 text-white rounded text-xs font-bold uppercase tracking-widest hover:bg-blue-800 transition-all shadow-lg active:scale-95">Get A Quote</a>
+        </nav>
+
+        <button id="menu-btn" class="md:hidden p-2 text-slate-900">
+          <i data-lucide="menu" class="w-8 h-8"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Nav -->
+      <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white shadow-2xl border-t flex flex-col p-6 space-y-4 animate-in fade-in slide-in-from-top-4">
+        <a href="#home" class="mobile-link text-lg font-bold border-b pb-2">Home</a>
+        <a href="#about" class="mobile-link text-lg font-bold border-b pb-2">About</a>
+        <a href="#services" class="mobile-link text-lg font-bold border-b pb-2">Services</a>
+        <a href="#products" class="mobile-link text-lg font-bold border-b pb-2">Products</a>
+        <a href="#contact" class="mobile-link text-lg font-bold text-blue-700">Contact Us</a>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-[90vh] flex items-center justify-center">
+      <div class="absolute inset-0 z-0">
+        <!-- Molten Steel/Industrial High Res Image -->
+        <img src="https://images.unsplash.com/photo-1565439396788-297cc899ccba?q=80&w=2000&auto=format&fit=crop" alt="Molten Metal" class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-slate-900/70 backdrop-grayscale-[0.4]"></div>
+      </div>
+
+      <div class="container mx-auto px-4 relative z-10 text-white">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 mb-4 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full border border-white/20">
+            <span class="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
+            <span class="text-xs font-bold uppercase tracking-[0.2em]">Excellence in Metallurgy</span>
+          </div>
+          <h2 class="text-5xl md:text-7xl font-bold mb-6 leading-[1.1]">
+            Excellence in Metal Processing &<span class="text-blue-400"> Supply</span>
+          </h2>
+          <p class="text-xl text-slate-300 mb-10 leading-relaxed max-w-2xl font-light">
+            Quality manufacturing of basic iron and steel solutions. Driven by precision, durability, and technological superiority.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-5">
+            <a href="#contact" class="px-10 py-4 bg-blue-600 text-white font-bold rounded shadow-xl hover:bg-blue-700 transition-all uppercase text-sm tracking-widest text-center">
+              Industrial Inquiry
+            </a>
+            <a href="#products" class="px-10 py-4 bg-transparent border-2 border-white text-white font-bold rounded hover:bg-white hover:text-slate-900 transition-all uppercase text-sm tracking-widest text-center">
+              View Inventory
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white overflow-hidden">
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col lg:flex-row gap-16 items-center">
+          <div class="lg:w-1/2 relative group">
+            <div class="absolute -top-10 -left-10 w-64 h-64 bg-slate-100 rounded-full blur-3xl opacity-60"></div>
+            <!-- Improved modern factory photo -->
+            <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=80&w=1200&auto=format&fit=crop" alt="Large Scale Steel Production" class="relative z-10 rounded-2xl shadow-2xl transition-transform duration-700 group-hover:scale-105" />
+            <div class="absolute -bottom-8 -right-8 bg-slate-900 p-8 rounded-xl shadow-2xl z-20 text-white max-w-[240px]">
+              <p class="text-3xl font-bold mb-1"></p>
+              <p class="text-xs uppercase tracking-widest font-bold text-slate-400 leading-tight">Manufacturing of iron & steel</p>
+            </div>
+          </div>
+          
+          <div class="lg:w-1/2">
+            <h3 class="text-blue-700 font-extrabold uppercase tracking-[0.3em] mb-4 text-xs italic">Established Precision</h3>
+            <h2 class="text-4xl font-bold text-slate-900 mb-8 leading-tight italic">Forging Reliable Metals for India's Future</h2>
+            <div class="space-y-6 text-slate-600 leading-relaxed text-lg font-light">
+              <p>
+                At <b>Nikhil Industries</b>, we don’t just process metal; we provide the foundation for infrastructure and machinery. Based in Talwade, Pune, we specialize in high-grade industrial iron and steel processing.
+              </p>
+              <p>
+                Our manufacturing process involves rigorous quality checks and modern heat treatment techniques to ensure every component delivered surpasses global benchmarks.
+              </p>
+            </div>
+            
+            <div class="mt-10 grid grid-cols-2 gap-6 border-t pt-10">
+              <div class="flex items-center gap-4">
+                <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-blue-700 shadow-inner">
+                  <i data-lucide="check" class="w-5 h-5"></i>
+                </div>
+                <span class="font-bold text-slate-800 text-sm uppercase tracking-wide">Heavy Fabrication</span>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-blue-700 shadow-inner">
+                  <i data-lucide="check" class="w-5 h-5"></i>
+                </div>
+                <span class="font-bold text-slate-800 text-sm uppercase tracking-wide">Base Steel Pipes</span>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-blue-700 shadow-inner">
+                  <i data-lucide="check" class="w-5 h-5"></i>
+                </div>
+                <span class="font-bold text-slate-800 text-sm uppercase tracking-wide">Molten Iron Tech</span>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-blue-700 shadow-inner">
+                  <i data-lucide="check" class="w-5 h-5"></i>
+                </div>
+                <span class="font-bold text-slate-800 text-sm uppercase tracking-wide">NIC-Level Accuracy</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-slate-50 relative border-y">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-20">
+          <h2 class="text-3xl font-extrabold uppercase tracking-widest text-slate-900">Manufacturing Expertise</h2>
+          <p class="text-slate-500 mt-2 max-w-lg mx-auto italic">Industry-standard metallurgy solutions tailored for commercial sectors.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-0 border overflow-hidden rounded-2xl shadow-sm">
+          <!-- Service Card -->
+          <div class="bg-white p-12 border-r last:border-0 hover:bg-slate-900 group transition-all duration-500">
+            <div class="mb-10 text-blue-600 group-hover:text-blue-400 transition-colors">
+              <i data-lucide="waves" class="w-12 h-12"></i>
+            </div>
+            <h4 class="text-xl font-bold mb-4 text-slate-900 group-hover:text-white uppercase italic">Steel Refining</h4>
+            <p class="text-slate-500 group-hover:text-slate-400 text-sm leading-relaxed mb-6">Expert refinement of scrap and basic ores into high-purity iron for infrastructure work.</p>
+            <i data-lucide="arrow-right" class="w-6 h-6 text-slate-200 group-hover:text-blue-500 transition-colors"></i>
+          </div>
+          <!-- Service Card -->
+          <div class="bg-white p-12 border-r last:border-0 hover:bg-slate-900 group transition-all duration-500">
+            <div class="mb-10 text-blue-600 group-hover:text-blue-400 transition-colors">
+              <i data-lucide="hammer" class="w-12 h-12"></i>
+            </div>
+            <h4 class="text-xl font-bold mb-4 text-slate-900 group-hover:text-white uppercase italic">Heavy Moulding</h4>
+            <p class="text-slate-500 group-hover:text-slate-400 text-sm leading-relaxed mb-6">Foundry solutions for complex machinery components and industrial base parts.</p>
+            <i data-lucide="arrow-right" class="w-6 h-6 text-slate-200 group-hover:text-blue-500 transition-colors"></i>
+          </div>
+          <!-- Service Card -->
+          <div class="bg-white p-12 last:border-0 hover:bg-slate-900 group transition-all duration-500">
+            <div class="mb-10 text-blue-600 group-hover:text-blue-400 transition-colors">
+              <i data-lucide="settings-2" class="w-12 h-12"></i>
+            </div>
+            <h4 class="text-xl font-bold mb-4 text-slate-900 group-hover:text-white uppercase italic">Material Scaling</h4>
+            <p class="text-slate-500 group-hover:text-slate-400 text-sm leading-relaxed mb-6">Batch production for bulk supply requirements, maintaining consistent metallurgy Grade 24.</p>
+            <i data-lucide="arrow-right" class="w-6 h-6 text-slate-200 group-hover:text-blue-500 transition-colors"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section id="products" class="py-24 bg-white">
+      <div class="container mx-auto px-4 text-center">
+        <h3 class="text-xs font-bold text-blue-700 tracking-[0.4em] mb-3 uppercase">Primary Outputs</h3>
+        <h2 class="text-4xl font-bold mb-16 italic">Material Catalogue</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Iron/Steel high-quality image placeholders -->
+          <div class="relative rounded-xl overflow-hidden shadow-2xl h-80 group">
+             <img src="https://images.unsplash.com/photo-1516733968668-dbdce39c46ef?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" alt="Iron Bars">
+             <div class="absolute inset-0 bg-slate-900/40 p-8 flex flex-col justify-end text-left group-hover:bg-blue-900/30">
+               <h4 class="text-2xl font-bold text-white uppercase italic">High-Tensile Bars</h4>
+               <p class="text-slate-200 text-sm mt-1 uppercase tracking-widest font-semibold opacity-0 group-hover:opacity-100 transition-all">Steel Graded Division</p>
+             </div>
+          </div>
+          <div class="relative rounded-xl overflow-hidden shadow-2xl h-80 group">
+            <img src="https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" alt="Plates">
+            <div class="absolute inset-0 bg-slate-900/40 p-8 flex flex-col justify-end text-left group-hover:bg-blue-900/30">
+              <h4 class="text-2xl font-bold text-white uppercase italic">Base Metal Plates</h4>
+              <p class="text-slate-200 text-sm mt-1 uppercase tracking-widest font-semibold opacity-0 group-hover:opacity-100 transition-all">Industrial Application</p>
+            </div>
+          </div>
+          <div class="relative rounded-xl overflow-hidden shadow-2xl h-80 group">
+            <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" alt="I Beams">
+            <div class="absolute inset-0 bg-slate-900/40 p-8 flex flex-col justify-end text-left group-hover:bg-blue-900/30">
+              <h4 class="text-2xl font-bold text-white uppercase italic">Forged Sections</h4>
+              <p class="text-slate-200 text-sm mt-1 uppercase tracking-widest font-semibold opacity-0 group-hover:opacity-100 transition-all">Precision Sections</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Info -->
+    <section id="contact" class="bg-slate-950 py-24 text-white overflow-hidden relative">
+      <div class="absolute top-0 right-0 w-1/3 h-full bg-blue-900/20 skew-x-12 translate-x-32 hidden lg:block"></div>
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col lg:flex-row gap-20">
+          <div class="lg:w-1/2">
+            <h2 class="text-4xl font-extrabold mb-4 italic">Nikhil Industries <br/>Division of Metals</h2>
+            <div class="w-20 h-2 bg-blue-600 mb-10"></div>
+            
+            <div class="space-y-12">
+              <div class="flex items-start gap-6">
+                <i data-lucide="navigation" class="text-blue-500 w-10 h-10 mt-1"></i>
+                <div>
+                  <h4 class="font-bold text-lg uppercase tracking-wider mb-2">Address</h4>
+                  <p class="text-slate-400 font-light leading-relaxed italic max-w-sm text-lg">
+                    GAT NO 463, Tukaram Nagar, <br/>Talwade, Pune - 411062
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start gap-6">
+                <i data-lucide="cpu" class="text-blue-500 w-10 h-10 mt-1"></i>
+                <div>
+                  <h4 class="font-bold text-lg uppercase tracking-wider mb-2">Contact</h4>
+                  <p class="text-3xl font-bold tracking-tight text-white mb-2 underline decoration-blue-600 underline-offset-8 transition-colors hover:text-blue-500">
+                    <a href="tel:7761068664">7761068664</a>
+                  </p>
+                  <p class="text-lg text-slate-400">
+                    <a href="mailto:account@nikhilindustries.online">account@nikhilindustries.online</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="lg:w-1/2">
+             <div class="h-[450px] w-full bg-slate-900 rounded-3xl overflow-hidden grayscale hover:grayscale-0 transition-all duration-1000 border border-slate-800 shadow-3xl group">
+               <!-- Embedded Location -->
+               <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.4682046524316!2d73.7947119759247!3d18.6655183824558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b9e76d796587%3A0x6d97034f59046f40!2sTalwade%2C%20Pimpri-Chinchwad%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                width="100%" 
+                height="100%" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                class="group-hover:scale-105 transition-transform duration-[2000ms]"
+              ></iframe>
+             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimal Footer -->
+    <footer class="bg-black py-8 border-t border-slate-900">
+      <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-xs text-slate-600 uppercase tracking-widest font-bold">
+        <p>&copy; <span id="year"></span> Nikhil Industries. All Power Reserved.</p>
+        <div class="mt-4 md:mt-0 flex gap-6 italic">
+          <a href="#" class="hover:text-blue-500">Home</a>
+          <a href="#" class="hover:text-blue-500">About Us</a>
+          <a href="#" class="hover:text-blue-500">Contact Us</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
